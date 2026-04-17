@@ -30,8 +30,8 @@ jobs:
       - name: Upload Artifacts
         uses: actions/upload-pages-artifact@v3
         with:
-          # TanStack Start outputs static files to .output/public
-          path: .output/public
+          # Pointing to 'dist' which is the default for Vite
+          path: dist
 
   deploy:
     needs: build_site
