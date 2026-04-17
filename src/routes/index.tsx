@@ -1,44 +1,44 @@
 import { createFileRoute } from "@tanstack/react-router";
 import heroImg from "@/assets/hero-tattoo.jpg";
 import studioImg from "@/assets/studio.jpg";
-import x1 from "@/assets/xandao-1.jpg";
-import x2 from "@/assets/xandao-2.jpg";
-import x3 from "@/assets/xandao-3.jpg";
-import x4 from "@/assets/xandao-8.jpg";
-import x5 from "@/assets/xandao-5.jpg";
-import x7 from "@/assets/xandao-7.jpg";
-import artistImg from "@/assets/xandao-bio.png";
+import p1 from "@/assets/portfolio-1.png";
+import p2 from "@/assets/portfolio-2.png";
+import p3 from "@/assets/portfolio-3.png";
+import p4 from "@/assets/portfolio-4.png";
+import p5 from "@/assets/portfolio-5.png";
+import p6 from "@/assets/portfolio-6.png";
+import artistImg from "@/assets/leandro-bio.jpg";
 
 export const Route = createFileRoute("/")({
   component: Index,
 });
 
 const WHATSAPP_URL =
-  "https://wa.me/5513996544419?text=vim%20pelo%20site,%20e%20gostaria%20de%20fazer%20um%20orcamento";
-const PHONE_DISPLAY = "(13) 99654-4419";
-const ADDRESS = "R. Benjamin Constant, 61 - Sala 216 - 2° Andar - Centro, São Vicente - SP";
+  "https://wa.me/5513988792122?text=Vim%20pelo%20site%20da%20Santa%20Paz%20Tattoo,%20gostaria%20de%20fazer%20um%20orçamento";
+const PHONE_DISPLAY = "(13) 98879-2122";
+const ADDRESS = "Av. Presidente Wilson, 1553 - sala 22 - Centro, São Vicente - SP";
 
 const portfolio = [
-  { src: x1, alt: "Pena e andorinha no pescoço — traço fino" },
-  { src: x2, alt: "Caveira e ondas estilo oriental no peito" },
-  { src: x3, alt: "Anjo com sacos de dinheiro — black & grey no antebraço" },
-  { src: x4, alt: "Realismo black & grey — retrato com dólares no braço" },
-  { src: x5, alt: "Homenagem fine line — Eva" },
-  { src: x7, alt: "Onça com flores nas costas — black & grey" },
+  { src: p1, alt: "Bússola e corda em realismo black & grey" },
+  { src: p2, alt: "Peça de armadura detalhada na perna" },
+  { src: p3, alt: "Tatuagem de escrita 'Resilience' nas costelas" },
+  { src: p4, alt: "Caveira mexicana com detalhes coloridos" },
+  { src: p5, alt: "Olhar de tigre em realismo no antebraço" },
+  { src: p6, alt: "Rosas em black & grey na canela" },
 ];
 
 const testimonials = [
   {
-    name: "Giovanna Laura",
-    text: "Ambiente confortável, com um bom profissional, educado e pronto pra esclarecer todas suas dúvidas!",
+    name: "Sereia Black",
+    text: "Meu lugar 😍✒️ Pessoas maravilhosas e ótimo ambiente e profissionais 🥰",
   },
   {
-    name: "Kevyn Maciel",
-    text: "Serviço de excelente qualidade. O Xandão é muito atencioso, tatua com agilidade e com muita excelência.",
+    name: "ALEXANDRE BJJ",
+    text: "O cara é fera, simply the best, valeu Leandro as tattoos ficaram show. Me preparando para a próxima sessão.",
   },
   {
-    name: "Beatriz Simões",
-    text: "Conheço o trabalho do Xandão a 16 anos e hoje retornei ao seu Studio. Super competente. Recomendo!",
+    name: "Patrícia Brito",
+    text: "O Leandro é super simpático e calmo. Fiquei bem tranquila não doeu pra fazer as tattoos, ele tem a mão muito boa! Amei o resultado.",
   },
 ];
 
@@ -126,7 +126,7 @@ function Index() {
       {/* NAV */}
       <nav className="absolute top-0 right-0 left-0 z-30 flex items-center justify-between px-6 py-5 md:px-12">
         <div className="font-display text-lg tracking-[0.25em] text-foreground md:text-xl">
-          XANDÃO<span className="text-primary">.</span>TATTOO
+          SANTA PAZ<span className="text-primary">.</span>TATTOO
         </div>
         <a
           href={WHATSAPP_URL}
@@ -178,7 +178,7 @@ function Index() {
               <div className="flex items-center gap-3">
                 <Stars rating={4.9} />
                 <span className="font-display text-sm tracking-widest text-muted-foreground uppercase">
-                  4.9 · 133 avaliações
+                  4.9 · 30 avaliações
                 </span>
               </div>
             </div>
@@ -199,7 +199,7 @@ function Index() {
               <div>
                 <div className="font-display text-3xl text-gradient-gold md:text-4xl">4.9</div>
                 <div className="mt-1 font-display text-xs tracking-widest text-muted-foreground uppercase">
-                  Reputação
+                  30 Avaliações
                 </div>
               </div>
             </div>
@@ -289,7 +289,7 @@ function Index() {
               <div>
                 <Stars rating={4.9} />
                 <p className="mt-1 text-xs tracking-widest text-muted-foreground uppercase">
-                  133 avaliações reais
+                  30 avaliações reais
                 </p>
               </div>
             </div>
@@ -327,7 +327,7 @@ function Index() {
             <div className="relative aspect-[4/5] overflow-hidden border border-border bg-card md:aspect-square lg:aspect-[4/5]">
               <img
                 src={artistImg}
-                alt="Xandão Tattoo — O Artista"
+                alt="Leandro — O Artista"
                 loading="lazy"
                 width={800}
                 height={1000}
@@ -342,7 +342,7 @@ function Index() {
                 ◢ O Artista por trás da agulha
               </p>
               <h2 className="font-display text-5xl leading-[0.95] uppercase md:text-7xl">
-                Xandão <br />
+                Santa Paz <br />
                 <span className="text-gradient-blood">Tattoo</span>.
               </h2>
               
@@ -353,13 +353,13 @@ function Index() {
                 
                 <div className="space-y-4 text-muted-foreground">
                   <p>
-                    Com mais de 16 anos de experiência no cenário da tatuagem, Xandão se consolidou como uma das principais referências em **Realismo** e **Traço Fino** na Baixada Santista.
+                    Com anos de experiência no cenário da tatuagem, Leandro se consolidou como uma das principais referências em São Vicente.
                   </p>
                   <p>
                     Sua jornada começou pela paixão pelo desenho clássico, o que trouxe para suas tatuagens uma precisão técnica e um olhar artístico diferenciado. Cada projeto no estúdio é tratado como único, respeitando a anatomia e a história de cada cliente.
                   </p>
                   <p>
-                    Localizado no Helbor Offices em São Vicente, o estúdio oferece um ambiente exclusivo e seguro para transformar ideias em arte permanente.
+                    Localizado no Centro de São Vicente, o estúdio oferece um ambiente exclusivo e seguro para transformar ideias em arte permanente.
                   </p>
                 </div>
 
@@ -422,7 +422,7 @@ function Index() {
                 <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
                 <div className="absolute right-0 bottom-0 left-0 translate-y-4 p-6 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
                   <p className="font-display text-sm tracking-widest text-gold uppercase">
-                    Xandão Tattoo
+                    Santa Paz Tattoo
                   </p>
                   <p className="mt-1 font-serif text-foreground italic">{p.alt}</p>
                 </div>
@@ -441,7 +441,7 @@ function Index() {
         <div className="absolute inset-0">
           <img
             src={studioImg}
-            alt="Xandão trabalhando no estúdio"
+            alt="Leandro trabalhando no estúdio"
             loading="lazy"
             width={1536}
             height={1024}
@@ -551,7 +551,7 @@ function Index() {
           <div className="relative aspect-square overflow-hidden border border-border bg-background">
             <iframe
               title="Localização do estúdio em São Vicente"
-              src="https://www.google.com/maps?q=Benjamin%20Constant%2061%2C%20S%C3%A3o%20Vicente&output=embed"
+              src="https://www.google.com/maps?q=Av.%20Presidente%20Wilson%2C%201553%20-%20sala%2022%20-%20Centro%2C%20S%C3%A3o%20Vicente&output=embed"
               loading="lazy"
               className="h-full w-full grayscale invert-[0.92] hue-rotate-180"
               referrerPolicy="no-referrer-when-downgrade"
@@ -591,13 +591,13 @@ function Index() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 md:flex-row">
           <div className="flex items-center gap-4">
             <div className="font-display text-lg tracking-[0.25em]">
-              XANDÃO<span className="text-primary">.</span>TATTOO
+              SANTA PAZ<span className="text-primary">.</span>TATTOO
             </div>
             <a
-              href="https://www.instagram.com/xandaotattoo2/"
+              href="https://www.instagram.com/santapaztattoo/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Instagram do Xandão Tattoo"
+              aria-label="Instagram da Santa Paz Tattoo"
               className="flex h-9 w-9 items-center justify-center border border-border bg-card/50 text-muted-foreground transition-all hover:border-primary hover:text-primary hover:scale-110"
             >
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} className="h-5 w-5">
