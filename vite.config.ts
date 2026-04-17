@@ -1,7 +1,17 @@
-import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+import path from "path";
+import { TanStackRouterVite } from "@tanstack/router-plugin/vite";
 
 export default defineConfig({
-  vite: {
-    base: process.env.VITE_BASE_PATH || "/",
-  }
+  plugins: [
+    TanStackRouterVite(),
+    react(),
+  ],
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
+    },
+  },
+  base: process.env.VITE_BASE_PATH || "/",
 });
